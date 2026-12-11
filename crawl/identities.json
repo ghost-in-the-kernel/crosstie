@@ -1,0 +1,240 @@
+{
+  "tool": "suite-builder",
+  "ledgerVersion": 1,
+  "entities": [
+    {
+      "id": "type:/",
+      "kind": "page-type",
+      "introducedAt": "7ac0573844d2af86db1dbb04491e8621db9eac614a6a43580e359a338ddb87ca",
+      "cls": "HomePage",
+      "patterns": [
+        "/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "7ac0573844d2af86db1dbb04491e8621db9eac614a6a43580e359a338ddb87ca"
+      }
+    },
+    {
+      "id": "type:/solutions/loss-control",
+      "kind": "page-type",
+      "introducedAt": "7ac0573844d2af86db1dbb04491e8621db9eac614a6a43580e359a338ddb87ca",
+      "cls": "SolutionsLossControlPage",
+      "patterns": [
+        "/solutions/loss-control"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "7ac0573844d2af86db1dbb04491e8621db9eac614a6a43580e359a338ddb87ca"
+      }
+    },
+    {
+      "id": "type:/company/*",
+      "kind": "page-type",
+      "introducedAt": "7ac0573844d2af86db1dbb04491e8621db9eac614a6a43580e359a338ddb87ca",
+      "cls": "CompanyPage",
+      "patterns": [
+        "/company/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "7ac0573844d2af86db1dbb04491e8621db9eac614a6a43580e359a338ddb87ca"
+      }
+    },
+    {
+      "id": "type:/lines-of-business",
+      "kind": "page-type",
+      "introducedAt": "7ac0573844d2af86db1dbb04491e8621db9eac614a6a43580e359a338ddb87ca",
+      "cls": "LinesOfBusinessPage",
+      "patterns": [
+        "/lines-of-business"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "7ac0573844d2af86db1dbb04491e8621db9eac614a6a43580e359a338ddb87ca"
+      }
+    },
+    {
+      "id": "type:/contact",
+      "kind": "page-type",
+      "introducedAt": "7ac0573844d2af86db1dbb04491e8621db9eac614a6a43580e359a338ddb87ca",
+      "cls": "ContactPage",
+      "patterns": [
+        "/contact"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "7ac0573844d2af86db1dbb04491e8621db9eac614a6a43580e359a338ddb87ca"
+      }
+    },
+    {
+      "id": "type:/demo",
+      "kind": "page-type",
+      "introducedAt": "7ac0573844d2af86db1dbb04491e8621db9eac614a6a43580e359a338ddb87ca",
+      "cls": "DemoPage",
+      "patterns": [
+        "/demo"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "7ac0573844d2af86db1dbb04491e8621db9eac614a6a43580e359a338ddb87ca"
+      }
+    },
+    {
+      "id": "type:/case-studies",
+      "kind": "page-type",
+      "introducedAt": "7ac0573844d2af86db1dbb04491e8621db9eac614a6a43580e359a338ddb87ca",
+      "cls": "CaseStudiesPage",
+      "patterns": [
+        "/case-studies"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "7ac0573844d2af86db1dbb04491e8621db9eac614a6a43580e359a338ddb87ca"
+      }
+    },
+    {
+      "id": "type:/privacy-policy",
+      "kind": "page-type",
+      "introducedAt": "7ac0573844d2af86db1dbb04491e8621db9eac614a6a43580e359a338ddb87ca",
+      "cls": "PrivacyPolicyPage",
+      "patterns": [
+        "/privacy-policy"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "7ac0573844d2af86db1dbb04491e8621db9eac614a6a43580e359a338ddb87ca"
+      }
+    },
+    {
+      "id": "type:/solutions/intelligent-document-processing",
+      "kind": "page-type",
+      "introducedAt": "7ac0573844d2af86db1dbb04491e8621db9eac614a6a43580e359a338ddb87ca",
+      "cls": "SolutionsIntelligentDocumentProcessingPage",
+      "patterns": [
+        "/solutions/intelligent-document-processing"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "7ac0573844d2af86db1dbb04491e8621db9eac614a6a43580e359a338ddb87ca"
+      }
+    },
+    {
+      "id": "type:/solutions/*",
+      "kind": "page-type",
+      "introducedAt": "7ac0573844d2af86db1dbb04491e8621db9eac614a6a43580e359a338ddb87ca",
+      "cls": "SolutionPage",
+      "patterns": [
+        "/solutions/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "7ac0573844d2af86db1dbb04491e8621db9eac614a6a43580e359a338ddb87ca"
+      }
+    },
+    {
+      "id": "type:/solutions/claimant-experience",
+      "kind": "page-type",
+      "introducedAt": "7ac0573844d2af86db1dbb04491e8621db9eac614a6a43580e359a338ddb87ca",
+      "cls": "SolutionsClaimantExperiencePage",
+      "patterns": [
+        "/solutions/claimant-experience"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "7ac0573844d2af86db1dbb04491e8621db9eac614a6a43580e359a338ddb87ca"
+      }
+    },
+    {
+      "id": "type:/solutions/insurance-native-etl",
+      "kind": "page-type",
+      "introducedAt": "7ac0573844d2af86db1dbb04491e8621db9eac614a6a43580e359a338ddb87ca",
+      "cls": "SolutionsInsuranceNativeEtlPage",
+      "patterns": [
+        "/solutions/insurance-native-etl"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "7ac0573844d2af86db1dbb04491e8621db9eac614a6a43580e359a338ddb87ca"
+      }
+    },
+    {
+      "id": "type:/solutions/customer-portal",
+      "kind": "page-type",
+      "introducedAt": "7ac0573844d2af86db1dbb04491e8621db9eac614a6a43580e359a338ddb87ca",
+      "cls": "SolutionsCustomerPortalPage",
+      "patterns": [
+        "/solutions/customer-portal"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "7ac0573844d2af86db1dbb04491e8621db9eac614a6a43580e359a338ddb87ca"
+      }
+    },
+    {
+      "id": "type:/solutions/intake",
+      "kind": "page-type",
+      "introducedAt": "7ac0573844d2af86db1dbb04491e8621db9eac614a6a43580e359a338ddb87ca",
+      "cls": "SolutionsIntakePage",
+      "patterns": [
+        "/solutions/intake"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "7ac0573844d2af86db1dbb04491e8621db9eac614a6a43580e359a338ddb87ca"
+      }
+    },
+    {
+      "id": "type:/company/about",
+      "kind": "page-type",
+      "introducedAt": "7ac0573844d2af86db1dbb04491e8621db9eac614a6a43580e359a338ddb87ca",
+      "cls": "CompanyAboutPage",
+      "patterns": [
+        "/company/about"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "7ac0573844d2af86db1dbb04491e8621db9eac614a6a43580e359a338ddb87ca"
+      }
+    },
+    {
+      "id": "type:/company/career",
+      "kind": "page-type",
+      "introducedAt": "7ac0573844d2af86db1dbb04491e8621db9eac614a6a43580e359a338ddb87ca",
+      "cls": "CompanyCareerPage",
+      "patterns": [
+        "/company/career"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "7ac0573844d2af86db1dbb04491e8621db9eac614a6a43580e359a338ddb87ca"
+      }
+    },
+    {
+      "id": "type:/company/security",
+      "kind": "page-type",
+      "introducedAt": "7ac0573844d2af86db1dbb04491e8621db9eac614a6a43580e359a338ddb87ca",
+      "cls": "CompanySecurityPage",
+      "patterns": [
+        "/company/security"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "7ac0573844d2af86db1dbb04491e8621db9eac614a6a43580e359a338ddb87ca"
+      }
+    },
+    {
+      "id": "type:/case-studies/*",
+      "kind": "page-type",
+      "introducedAt": "7ac0573844d2af86db1dbb04491e8621db9eac614a6a43580e359a338ddb87ca",
+      "cls": "CaseStudyPage",
+      "patterns": [
+        "/case-studies/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "7ac0573844d2af86db1dbb04491e8621db9eac614a6a43580e359a338ddb87ca"
+      }
+    }
+  ]
+}

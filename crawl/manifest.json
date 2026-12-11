@@ -1,0 +1,47 @@
+{
+  "tool": "suite-builder",
+  "version": "1.39.0",
+  "generator": {
+    "deterministic": true,
+    "models": "none"
+  },
+  "build": {
+    "commit": "bd84cb62916d5121e73485b21557175d83fcdb1d",
+    "branch": "main"
+  },
+  "framework": "playwright",
+  "generatedAt": "2026-12-11T04:35:21.696Z",
+  "command": "suite-builder build https://crosstietech.com/",
+  "templates": "crawl/crosstietech.com.templates.json",
+  "crawl": "crawl/crosstietech.com.crawl.json",
+  "crawlFileSaved": "2026-12-11T04:35:21.194Z",
+  "pages": {
+    "ship": "all",
+    "crawl": "7ac0573844d2af86",
+    "signedIn": false,
+    "roles": []
+  },
+  "accounts": [
+    {
+      "role": "user",
+      "file": "secrets/user.login",
+      "environment": [
+        "SUITE_USER_USERNAME",
+        "SUITE_USER_PASSWORD"
+      ],
+      "docked": "<Suite Builder's secrets folder, DOCK.md's last line>/<site>/user.login"
+    },
+    {
+      "role": "admin",
+      "file": "secrets/admin.login",
+      "environment": [
+        "SUITE_ADMIN_USERNAME",
+        "SUITE_ADMIN_PASSWORD"
+      ],
+      "docked": "<Suite Builder's secrets folder, DOCK.md's last line>/<site>/admin.login"
+    }
+  ],
+  "classes": [
+    "audit"
+  ]
+}
